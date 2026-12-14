@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saiful-news-today.vercel.app/sitemap.xml
+Sitemap: https://the-daily-voice.vercel.app/sitemap.xml

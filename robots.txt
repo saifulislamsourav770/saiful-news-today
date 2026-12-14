@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saiful-news-today.vercel.app/sitemap.xml

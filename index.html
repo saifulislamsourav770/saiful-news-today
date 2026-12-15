@@ -102,7 +102,7 @@ footer a{display:block;padding:3px 0}
 .morning{display:grid;grid-template-columns:1.4fr 1fr;gap:0;margin-bottom:22px;background:linear-gradient(135deg,#fff7e6,#fff);border:1px solid #f0d9a0;border-radius:12px;overflow:hidden}.morning .pad h2{font-size:28px;color:#8a5a00}.wx{background:linear-gradient(135deg,#0b3d5c,#1a7a8c);color:#fff;padding:18px}.wx .temp{font-size:44px;font-weight:800;line-height:1}.wx table{width:100%;font-size:14px;margin-top:10px;border-collapse:collapse}.wx td{padding:3px 0}.district-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.district-list .card{padding:16px}.district-tag{display:inline-block;background:var(--green);color:#fff;border-radius:20px;padding:2px 12px;font-size:13px;font-weight:700;margin-bottom:8px}@media(max-width:820px){.morning,.district-list{grid-template-columns:1fr}}.visual{height:150px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Noto Serif Bengali',serif;font-size:26px;font-weight:800;text-align:center;padding:16px}.src{font-size:12px;color:#999}.byline{font-weight:600;color:#444;font-size:13px}
 .credit{font-size:11px;color:#999;padding:4px 10px}.card{cursor:pointer}.card:hover{box-shadow:0 6px 22px rgba(0,0,0,.12)}.thumb{width:90px;height:70px;object-fit:cover;border-radius:8px}.side .item{cursor:pointer}.readmore{color:var(--red);font-weight:700;font-size:14px;margin-top:8px;display:block}
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;display:none;overflow:auto;padding:18px}#modal.open{display:block}.modal-box{background:#fff;max-width:820px;margin:24px auto;border-radius:14px;overflow:hidden}.modal-box img{width:100%;max-height:420px;object-fit:cover}.modal-body{padding:24px}.modal-body h2{font-size:32px;margin:8px 0}.modal-body p{margin:0 0 16px;font-size:18px;line-height:1.85}.sharebar{margin-top:18px;padding-top:14px;border-top:1px solid #ddd;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sharebar a,.sharebar button{background:var(--red);color:#fff;border:0;border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font-size:15px}.close{position:sticky;top:0;float:right;background:var(--red);color:#fff;border:0;font-size:22px;width:44px;height:44px;border-radius:0 0 0 12px;cursor:pointer;z-index:2}</style>
-</head>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Daily Voice"></head>
 <body>
 <div class="topbar"><div class="wrap"><span id="date">মঙ্গলবার, ১৫ ডিসেম্বর ২০২৬ • ঢাকা, বাংলাদেশ</span><span>The Daily Voice — প্রতিদিনের কণ্ঠ • সর্বশেষ হালনাগাদ: ১৫ ডিসেম্বর, রাত ৭টা ৫০ মিনিট</span></div></div>
 <header><div class="wrap">
@@ -987,5 +987,5 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-</body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js');}</script></body>
 </html>

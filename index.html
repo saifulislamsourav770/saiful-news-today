@@ -1002,7 +1002,7 @@ function openCard(el){
  document.getElementById('share-fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link);
  document.getElementById('share-wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+link);
  document.getElementById('share-copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(link);document.getElementById('share-copy').innerText='কপি হয়েছে ✓'};
- document.title=title+' | The Daily Voice';
+ document.title=title+' | The Daily Voice';try{window.va&&window.va('pageview',{route:'/news/[title]',path:'/news/'+encodeURIComponent(title).slice(0,180)})}catch(e){}
  document.getElementById('modal').classList.add('open'); document.body.style.overflow='hidden';
 }
 function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow='';history.replaceState(null,'',location.pathname);document.title='The Daily Voice — প্রতিদিনের কণ্ঠ'}

@@ -931,8 +931,8 @@ function openCard(el){
  const cr=el.querySelector('.credit'); document.getElementById('mcredit').innerText=cr?cr.innerText:'';
  document.getElementById('mbody').innerHTML=paras(title,sum,kick?kick.innerText:'').map(x=>'<p>'+x+'</p>').join('');
  const src=el.querySelector('.src'); document.getElementById('msrc').innerText=src?src.innerText:'';
- const link=location.origin+location.pathname+'?news='+encodeURIComponent(title);
- history.replaceState(null,'',link);
+ const link=location.origin+'/api/news?t='+encodeURIComponent(title)+(img?'&img='+encodeURIComponent(img.getAttribute('src')):'');
+ history.replaceState(null,'',location.pathname+'?news='+encodeURIComponent(title));
  document.getElementById('share-fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link);
  document.getElementById('share-wa').href='https://wa.me/?text='+encodeURIComponent(title+'\n'+link);
  document.getElementById('share-copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(link);document.getElementById('share-copy').innerText='কপি হয়েছে ✓'};

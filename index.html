@@ -104,7 +104,7 @@ footer a{display:block;padding:3px 0}
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;display:none;overflow:auto;padding:18px}#modal.open{display:block}.modal-box{background:#fff;max-width:820px;margin:24px auto;border-radius:14px;overflow:hidden}.modal-box img{width:100%;max-height:420px;object-fit:cover}.modal-body{padding:24px}.modal-body h2{font-size:32px;margin:8px 0}.modal-body p{margin:0 0 16px;font-size:18px;line-height:1.85}.sharebar{margin-top:18px;padding-top:14px;border-top:1px solid #ddd;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sharebar a,.sharebar button{background:var(--red);color:#fff;border:0;border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font-size:15px}.close{position:sticky;top:0;float:right;background:var(--red);color:#fff;border:0;font-size:22px;width:44px;height:44px;border-radius:0 0 0 12px;cursor:pointer;z-index:2}</style>
 <link rel="manifest" href="/manifest.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Daily Voice"></head>
 <body>
-<div class="topbar"><div class="wrap"><span id="date">বুধবার, ১৬ ডিসেম্বর ২০২৬ • ঢাকা, বাংলাদেশ</span><span>The Daily Voice — প্রতিদিনের কণ্ঠ • সর্বশেষ হালনাগাদ: ১৭ ডিসেম্বর, সকাল ৯টা ৪৫ মিনিট</span></div></div>
+<div class="topbar"><div class="wrap"><span id="date">বৃহস্পতিবার, ১৭ ডিসেম্বর ২০২৬ • ঢাকা, বাংলাদেশ</span><span>The Daily Voice — প্রতিদিনের কণ্ঠ • সর্বশেষ হালনাগাদ: ১৭ ডিসেম্বর, সকাল ৯টা ৪৫ মিনিট</span></div></div>
 <header><div class="wrap">
 <div class="logo"><div class="logo-mark">DV</div><div><h1>The Daily <span>Voice</span></h1><div class="logo-bn">প্রতিদিনের কণ্ঠ</div></div></div>
 <p class="tagline">সত্যের সন্ধানে, সবার আগে</p>
@@ -212,7 +212,7 @@ footer a{display:block;padding:3px 0}
 </footer>
 <script>
 const d=new Date();
-document.getElementById('date').textContent='বুধবার, ১৬ ডিসেম্বর ২০২৬ • ঢাকা, বাংলাদেশ';
+try{document.getElementById('date').textContent=new Intl.DateTimeFormat('bn-BD',{timeZone:'Asia/Dhaka',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date())+' • ঢাকা, বাংলাদেশ';}catch(e){}
 document.getElementById('yr').textContent=d.getFullYear();
 </script>
 <div id="modal" role="dialog" aria-modal="true"><div class="modal-box"><button class="close" onclick="closeModal()">✕</button><img id="mimg" alt=""><p class="credit" id="mcredit"></p><div class="modal-body"><div class="kicker" id="mkicker"></div><h2 id="mtitle"></h2><p class="byline">নিজস্ব প্রতিবেদক • The Daily Voice</p><div id="mbody"></div><p class="src" id="msrc"></p><div class="sharebar"><b>এই খবরটি শেয়ার করুন:</b> <a id="share-fb" target="_blank" rel="noopener">Facebook</a> <a id="share-wa" target="_blank" rel="noopener">WhatsApp</a> <button id="share-copy" type="button">লিংক কপি</button></div></div></div></div>

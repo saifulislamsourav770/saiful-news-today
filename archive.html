@@ -51,8 +51,9 @@ nav a:hover{background:rgba(255,255,255,.16)}
 .ticker{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:stretch;overflow:hidden}
 .ticker-label{background:var(--red);color:#fff;font-weight:700;padding:9px 16px;white-space:nowrap;display:flex;align-items:center}
 .ticker-track{overflow:hidden;flex:1;display:flex;align-items:center}
-.ticker-inner{display:inline-block;white-space:nowrap;padding-left:100%;animation:tick 120s linear infinite;font-weight:500}
+.ticker-inner{display:inline-block;white-space:nowrap;padding-left:100%;animation:tick 900s linear infinite;font-weight:500}
 @keyframes tick{to{transform:translateX(-100%)}}
+.ticker:hover .ticker-inner,.ticker:active .ticker-inner{animation-play-state:paused}
 .ticker-inner span{margin-right:48px}
 .ticker-inner b{color:var(--red)}
 main{padding:24px 0 40px}
